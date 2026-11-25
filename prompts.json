@@ -1,0 +1,32 @@
+[
+  {
+    "id": "P1",
+    "category": "Zero-Shot (Low Complexity)",
+    "strategy": "Direct question with no extra context",
+    "prompt": "Explain the difference between a list and a tuple in Python."
+  },
+  {
+    "id": "P2",
+    "category": "Role & Audience Framing (Medium Complexity)",
+    "strategy": "Assigns a persona and target audience",
+    "prompt": "Act as a senior Python mentor explaining recursion to a 12-year-old beginner. Use a real-world analogy and a 5-line code example."
+  },
+  {
+    "id": "P3",
+    "category": "Chain-of-Thought Reasoning (High Complexity)",
+    "strategy": "Forces step-by-step logic before the final answer",
+    "prompt": "A store sells notebooks for $3 each or a pack of 4 for $10. If a student needs exactly 14 notebooks, what is the cheapest combination? Think step-by-step before giving the final price."
+  },
+  {
+    "id": "P4",
+    "category": "Few-Shot Classification (Medium Complexity)",
+    "strategy": "Provides input-output examples to enforce formatting",
+    "prompt": "Classify the sentiment of the customer review as POSITIVE, NEUTRAL, or NEGATIVE.\n\nReview: 'The app crashes every time I export a PDF.' -> NEGATIVE\nReview: 'It works as expected, nothing special.' -> NEUTRAL\nReview: 'Saved my team three hours this week alone!' -> POSITIVE\nReview: 'The interface is sleek, though setup took longer than advertised.' ->"
+  },
+  {
+    "id": "P5",
+    "category": "Strict Constraint & Structured Output (High Complexity)",
+    "strategy": "Enforces JSON schema and negative constraints",
+    "prompt": "Generate a 3-day study plan for learning Python file handling. Return ONLY valid JSON with keys 'day', 'topic', and 'practice_task'. Do not include markdown code fences or introductory text."
+  }
+]
